@@ -6,11 +6,6 @@ Works alongside [dwref](https://github.com/distributedweb/dwref) and maintains d
 - [Background](#background)
 - [Installation](#installation)
 - [Usage](#usage)
-- [Related Projects](#related-projects)
-- [Why Decentralized Internet](#why-the-internet-must-have-a-decentralized-alternative)
-- [Bench On The dWeb](#bench-on-the-dweb)
-- [License](#license)
-- [Copyright](#copyright)
 
 ## Background
 Works alongside [dwref](https://github.com/distributedweb/dwref) and maintains dwref's read/write data in memory.
