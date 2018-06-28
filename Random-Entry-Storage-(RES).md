@@ -25,19 +25,19 @@ A randomized memory-based [dPack](https://github.com/distributedweb/dpack/) dPac
 ### Install With NPM
 
 ```sh
-npm install dwres
+npm install @dwcore/res
 ```
 
 ### Install With YARN
 
 ```sh
-yarn add dwres
+yarn add @dwcore/res
 ```
 
 ## Usage
 
 ``` js
-var dWebRandEntry = require('dwres')
+var dWebRandEntry = require('@dwcore/res')
 var fs = require('fs')
 
 var dPackFile = dWebRandEntry('index.js')
