@@ -20,19 +20,19 @@ Works alongside [dwref](https://github.com/distributedweb/dwref) and maintains d
 ### Install With NPM
 
 ```sh
-npm install dwrem
+npm install @dwcore/rem
 ```
 
 ### Install With YARN
 
 ```sh
-yarn add dwrem
+yarn add @dwcore/rem
 ```
 
 ## Usage
 
 ``` js
-var dwrem = require('dwrem')
+var dwrem = require('@dwcore/rem')
 var dPackFile = dwrem()
 
 dPackFile.dPackWrite(0, Buffer.from('greetings'), function () {
