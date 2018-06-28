@@ -7,11 +7,6 @@ Persistent Reading/Writing To dPack Files. Stored In Random Memory by [dwrem](ht
 - [Installation](#installation)
 - [Usage](#usage)
 - [API](#api)
-- [Related Projects](#related-projects)
-- [Why Decentralized Internet](#why-the-internet-must-have-a-decentralized-alternative)
-- [Bench On The dWeb](#bench-on-the-dweb)
-- [License](#license)
-- [Copyright](#copyright)
 
 ## Background
 When receiving a dPack file that has been fragmented over the network, putting that file back together can be a difficult process. Due to the distributed nature of [dWeb](https://github.com/distributedweb/dweb), we use `dwREF` to write each fragment (taking each random piece of a file received, throughout various parts of a file) to disk, without having to open and close the file continuously which would end up causing many issues, including a hit to network performance and the local performance of a user's computer/server. 
