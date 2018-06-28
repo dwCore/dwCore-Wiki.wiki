@@ -6,11 +6,6 @@ Library For Creating dPack Memory-Based Storage Instances With Random Entry.
 - [Installation](#installation)
 - [Usage](#usage)
 - [API](#api)
-- [Related Projects](#related-projects)
-- [Why Decentralized Internet](#why-the-internet-must-have-a-decentralized-alternative)
-- [Bench On The dWeb](#bench-on-the-dweb)
-- [License](#license)
-- [Copyright](#copyright)
 
 ## Background
 A randomized memory-based [dPack](https://github.com/distributedweb/dpack/) dPackMemStorage instance is created using this library and provides the following API.
